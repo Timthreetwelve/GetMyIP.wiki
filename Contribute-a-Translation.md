@@ -87,4 +87,4 @@ When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX
 
 <BR/>
 
-### Thank You! :heart:
+### Thank You! ❤️
