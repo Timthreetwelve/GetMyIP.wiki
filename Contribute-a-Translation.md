@@ -1,9 +1,8 @@
-# Coming soon 
-
 ### Current Languages
 |Language|Code|Version Added|
 |:-------|:--:|:-----------:|
 |English|en-US|n/a|
+|English|en-GB|0.9.0|
 
 ### How to contribute
 If you would like to contribute to the Get My IP translation effort your help would certainly be appreciated. 👏 
