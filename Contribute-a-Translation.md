@@ -54,7 +54,7 @@ When you see a digit in curly braces, (e.g., `{0}`), that string will be interpo
 ### Carriage returns
 If a string has `&#13;` in it, this is a carriage return. They are used to break the string into multiple lines, usually in a tooltip or message box. Any string that contains a carriage return must also use the `xml:space=preserve` tag. For example:
 ``` XML
-<sys:String x:Key="MsgText_TwoLines" xml:space="preserve">This is on one line.&#13;This is on the next.</sys:String>
+<sys:String x:Key="TwoLines" xml:space="preserve">This is on one line.&#13;This is on the next.</sys:String>
 ```
 Feel free to adjust the position of the carriage return in the string if needed for clarity in the translated language.
 
