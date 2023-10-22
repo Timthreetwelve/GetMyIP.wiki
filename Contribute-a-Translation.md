@@ -15,7 +15,7 @@ If you have a question or feedback to share, I've enabled [Discussions](https://
 ### Pull Requests
 PRs are welcome for adding a new language or for making updates to an existing one. The PR should be for the language file only. 
 
-Now that I'm more comfortable working with PRs, they are the preferred way to add or update a language. However, if you aren't comfortable with using a pull request, I'm happy to work with you to find a way that we are both comfortable with. 
+Now that I'm more comfortable working with PRs, they are **the preferred way** to add or update a language. However, if you aren't comfortable with using a pull request, I'm happy to work with you to find a way that we are both comfortable with. 
 
 ***
 
