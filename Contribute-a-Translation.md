@@ -3,6 +3,9 @@
 |:-------|:--:|:-----------:|
 |English|en-US|n/a|
 |English|en-GB|0.9.0|
+|Dutch|nl-NL|0.9.2|
+|Italian|it-IT|0.9.2|
+|_Your Language_|?|?|
 
 ### How to contribute
 If you would like to contribute to the Get My IP translation effort your help would certainly be appreciated. 👏 
