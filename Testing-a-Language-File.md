@@ -75,3 +75,6 @@ The application was written in English. The same word or phrase may be longer in
 
 #### That's all
 Pretty simple, right? 😂
+
+#### Suggestions?
+⭐ Feel free to suggest improvements to this page by starting or adding to a [discussion](https://github.com/Timthreetwelve/GetMyIP/discussions)
