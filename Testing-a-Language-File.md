@@ -70,8 +70,10 @@ If there are errors, a message box will be shown. _The language files are loaded
 
 In the blue box, the message indicates the line number (15 in this case) and position of the error. In the red box, the message indicates that the key has already been added and the name of the key is 'NavTitle_Settings'.
 
-#### What if a string doesn't fit in the space provided or is misaligned?
-The application was written in English. The same word or phrase may be longer in other languages. I've tried to allow room for this, but I've probably overlooked something. Just open an issue and we'll work on it together. 😃
+#### What if?
+What if a string doesn't fit in the space provided or is misaligned?
+
+The application was written in English. The same word or phrase may be longer in other languages. I've tried to allow room for this, but I've probably overlooked something. Just open a [translation issue](https://github.com/Timthreetwelve/GetMyIP/issues/new/choose) and we'll work on it together. 😃
 
 #### That's all
 Pretty simple, right? 😂
