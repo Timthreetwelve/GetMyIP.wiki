@@ -9,13 +9,13 @@ Testing allows you to check:
 * That it fits in the space provided
 
 #### How the language files are used
-* The application always loads the en-US file first. This file contains all the language strings available to the application. It is the base from which other language files are derived.
-* If a language other than en-US is selected in Language Settings, it will be loaded next.
-  * These first files are compiled into the application and are not accessible for changes.
+* The application always loads the `en-US` file first. This file contains all the language strings available to the application. It is the base from which other language files are derived.
+* If a language other than `en-US` is selected in Language Settings, it will be loaded next.
+  * These first two files are compiled into the application and are not accessible for changes.
 * If the 'Enable language testing' option in Language settings is enabled, the test language file is loaded last.
-  * This file is located in the application folder. It is an XML file that can be edited.
+  * This file is located in the application folder. It is an XML file that can be edited. Only one language file at a time can be loaded for testing.
 
-When the application needs a language string, it searches these files from last to first. This enables the application to always find the language string, even if it needs to fall back to the default in the en-US file. This behavior allows us to use the test language file to check one or a few strings.  
+When the application needs a language string, it searches these files from last to first. This enables the application to always find the language string, even if it needs to fall back to the default in the `en-US` file. This behavior allows us to use the test language file to check one or a few strings.  
 
 #### How to test
 1. Start Get My IP and navigate to Language Setting.
@@ -77,4 +77,4 @@ The application was written in English. The same word or phrase may be longer in
 Pretty simple, right? 😂
 
 #### Suggestions?
-⭐ Feel free to suggest improvements to this page by starting or adding to a [discussion](https://github.com/Timthreetwelve/GetMyIP/discussions)
+⭐ Feel free to suggest improvements to this page by starting or adding to a [discussion](https://github.com/Timthreetwelve/GetMyIP/discussions/categories/ideas).
