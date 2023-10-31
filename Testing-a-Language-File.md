@@ -1,4 +1,5 @@
-### Starting with Get My IP version 0.9.3, language contributors can test a language file prior to submitting a PR. 
+### Language Testing
+Starting with Get My IP version 0.9.3, language contributors can test a language file prior to submitting a PR. 
 
 #### Benefits of testing
 Testing allows you to check:
