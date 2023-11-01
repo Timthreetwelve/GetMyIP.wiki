@@ -44,7 +44,7 @@ When the application needs a language string, it searches these files from last 
 5. Replace the provided string with the strings that are to be tested. Any number of strings can be added, from one line to the entire file.
 6. Keep in mind that the `ResourceDictionary` tags at the beginning and end of the file must remain as they are. Refer to the [contribution topic](https://github.com/Timthreetwelve/GetMyIP/wiki/Contribute-a-Translation) if needed.
 7. After the strings have been added, save the file. The file name must be `Strings.test.xaml`. The application will **not** find the file if it is renamed or in another folder. Additionally, ensure that the line endings are CRLF.
-8. Once the file is saved, return to Get My IP and check the Enable language testing checkbox. The application will restart.
+8. Once the file is saved, return to Get My IP and check the Enable language testing checkbox. **The application will restart.**
 
 ![GetMyIP_Enable_Testing](https://github.com/Timthreetwelve/GetMyIP/assets/43152358/b1ef86d5-b852-4856-b772-d57633a9df3a)
 
