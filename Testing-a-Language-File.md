@@ -3,10 +3,10 @@ Starting with Get My IP version 0.9.3, language contributors can test a language
 
 #### Benefits of testing
 Testing allows you to check:
-* That the language string is spelled and formatted correctly 
+* That the language strings are spelled correctly
+* That the language strings are right for the context in which they are used
+* That a string fits in the space provided, is aligned properly and any line breaks are in the correct position
 * That the language file is syntactically correct
-* That the language string is right for the context
-* That it fits in the space provided
 
 #### How the language files are used
 * The application always loads the `en-US` file first. This file contains all the language strings available to the application. It is the base from which other language files are derived.
@@ -19,11 +19,11 @@ When the application needs a language string, it searches these files from last 
 
 #### How to test
 1. Start Get My IP and navigate to Language Setting.
-2. Click the 'Open App Folder' button on the bottom row. This will open the folder in File Explorer.
+2. Click the 'Open App Folder' button on the bottom row. This will open the folder in File Explorer. Alternatively, you can press `Ctrl-Shift-F`.
 
 ![GetMyIP_Open_App_Folder](https://github.com/Timthreetwelve/GetMyIP/assets/43152358/849da509-d18f-4ba7-a6a7-349784d5acbe)
 
-3. Open the file named Strings.test.xaml with your editor. I suggest using an editor that will provide syntax highlighting for XML files. _Xaml file are really just XML files._
+3. Open the file named `Strings.test.xaml` with your editor. I suggest using an editor that will provide syntax highlighting for XML files. _Xaml files are just a type of XML file_.
 4. The file will look much like this:
 ``` XML
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -43,13 +43,13 @@ When the application needs a language string, it searches these files from last 
 ```
 5. Replace the provided string with the strings that are to be tested. Any number of strings can be added, from one line to the entire file.
 6. Keep in mind that the `ResourceDictionary` tags at the beginning and end of the file must remain as they are. Refer to the [contribution topic](https://github.com/Timthreetwelve/GetMyIP/wiki/Contribute-a-Translation) if needed.
-7. After the strings have been added, save the file. The file name must be **Strings.test.xaml**. The application will **not** find the file if it is renamed or in another folder. Additionally, ensure that the line endings are CRLF.
-8. Once the file is saved return to Get My IP and check the Enable language testing checkbox. The application will restart.
+7. After the strings have been added, save the file. The file name must be `Strings.test.xaml`. The application will **not** find the file if it is renamed or in another folder. Additionally, ensure that the line endings are CRLF.
+8. Once the file is saved, return to Get My IP and check the Enable language testing checkbox. The application will restart.
 
 ![GetMyIP_Enable_Testing](https://github.com/Timthreetwelve/GetMyIP/assets/43152358/b1ef86d5-b852-4856-b772-d57633a9df3a)
 
-9. You should now see your language strings.
-10. Should you need to make changes, you will need to restart the application to see the changes.
+9. You should now see your language strings in Get My IP.
+10. Should you need to make additional changes; you will need to restart the application for the changes to take effect.
 
 #### Log Messages
 The application log will contain two messages that are relevant to language testing. The first message indicates that language testing has been enabled. The second will show how many strings were loaded from the test language file.
@@ -73,7 +73,11 @@ In the blue box, the message indicates the line number (15 in this case) and pos
 #### What if?
 What if a string doesn't fit in the space provided or is misaligned?
 
-The application was written in English. The same word or phrase may be longer in other languages. I've tried to allow room for this, but I've probably overlooked something. Just open a [translation issue](https://github.com/Timthreetwelve/GetMyIP/issues/new/choose) and we'll work on it together. 😃
+* The application was written in English. The same word or phrase may be longer (or shorter) in other languages. I've tried to design for varying lengths of strings, but I may have overlooked something. Just open a [translation issue](https://github.com/Timthreetwelve/GetMyIP/issues/new/choose) and we'll work on it together. 😃
+
+What if the original `Strings.test.xaml` gets deleted or becomes unusable?
+
+* You can copy the original file from the repository here on GitHub, you can copy the code block that appears after item 4 above, or you could just reinstall the application.
 
 #### That's all
 Pretty simple, right? 😂
