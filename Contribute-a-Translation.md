@@ -88,6 +88,11 @@ Put this information after ` Translation contributed by: ` in the comments secti
 ### File Name
 When translation is complete, save the file as `Strings.xx-XX.xaml` where _xx-XX_ is the language code. 
 
+***
+
+### Test Your File
+Refer to the [Testing a Language File](https://github.com/Timthreetwelve/GetMyIP/wiki/Testing-a-Language-File) topic before submitting your contribution.
+
 <BR/>
 
 ### Thank You! ❤️
