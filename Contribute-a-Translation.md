@@ -22,7 +22,7 @@ Now that I'm more comfortable working with PRs, they are **the preferred way** t
 ***
 
 ### Do's and Don'ts
-- **Do** use the [Languages/Strings.en-US.xaml](https://github.com/Timthreetwelve/TimVer/blob/main/TimVer/Languages/Strings.en-US.xaml) file as a starting point. This file will be up to date with the latest changes. 
+- **Do** use the [Languages/Strings.en-US.xaml](https://github.com/Timthreetwelve/GetMyIP/blob/main/GetMyIP/Languages/Strings.en-US.xaml) file as a starting point. This file will be up to date with the latest changes. 
 
 - **Do** update the strings between the tags. For example, in the following, _Version_ would be updated to the appropriate word or phrase.
 ``` XML
