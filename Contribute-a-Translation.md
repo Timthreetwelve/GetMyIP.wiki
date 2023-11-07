@@ -72,7 +72,7 @@ If you use an editor that can display the file in XML format, such as **Notepad+
 - The language name in English.
 - The language code. For example, `(en-US)` 
 
-Put this information after ` Language name here: ` in the comments section at the top of the language file.
+Put this information after ` Language name: ` in the comments section at the top of the language file.
 
 ***
 
