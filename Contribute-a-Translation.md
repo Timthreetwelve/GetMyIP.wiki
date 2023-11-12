@@ -5,12 +5,22 @@
 |English|en-GB|0.9.0|
 |Dutch|nl-NL|0.9.2|
 |Italian|it-IT|0.9.2|
+|Slovak|sk-SK|0.9.3|
 |_Your Language_|?|?|
 
 ### How to contribute
 If you would like to contribute to the Get My IP translation effort your help would certainly be appreciated. 👏 
 
 If you have a question or feedback to share, I've enabled [Discussions](https://github.com/Timthreetwelve/GetMyIP/discussions) for this repository. 
+
+## New procedures as of 2023/11/12 
+To make this a smoother process for everyone involved, it has become necessary to create new procedures. 
+- Each new translation contribution or language file update must be associated with a pull request or a new translation issue.
+- Only one language file per PR or issue.
+- Before submitting a new translation or an updated language file, the file must be checked using the new Check Language File tool found [here](https://github.com/Timthreetwelve/CheckLanguageFile).
+- Updates to a language file will no longer be added to the bottom of the file. Instead, they will be done in place and **comments** will be added to the bottom of the language file. Adding updates to the bottom was leading to too many duplicate keys.
+- These comments will have a header record that will note when the change was made.
+- Changes to the language file will be noted in the comments. One comment per change.
 
 ***
 
@@ -50,15 +60,6 @@ The file is arranged into sections. Strings are grouped together based on how or
 
 ### Interpolated strings
 When you see a digit in curly braces, (e.g., `{0}`), that string will be interpolated at runtime, replacing the `{0}` with an appropriate value. The value can be a string or a number. For example, "Displaying `{0}` of `{1}` updates" might be displayed as "Displaying 23 of 142 updates". In addition to checking the translation, also check that the placement of the `{0}` makes sense in the translated language.
-
-***
-
-### Carriage returns
-If a string has `&#13;` in it, this is a carriage return. They are used to break the string into multiple lines, usually in a tooltip or message box. Any string that contains a carriage return must also use the `xml:space=preserve` tag. For example:
-``` XML
-<sys:String x:Key="TwoLines" xml:space="preserve">This is on one line.&#13;This is on the next.</sys:String>
-```
-Feel free to adjust the position of the carriage return in the string if needed for clarity in the translated language.
 
 ***
 
