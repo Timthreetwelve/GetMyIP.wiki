@@ -6,6 +6,8 @@
 |Dutch|nl-NL|0.9.2|
 |Italian|it-IT|0.9.2|
 |Slovak|sk-SK|0.9.3|
+|German|de-DE|0.9.6|
+|French|fr-FR|0.9.8|
 |_Your Language_|?|?|
 
 ### How to contribute
