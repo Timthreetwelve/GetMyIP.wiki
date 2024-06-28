@@ -8,6 +8,7 @@
 |Slovak|sk-SK|0.9.3|
 |German|de-DE|0.9.6|
 |French|fr-FR|0.9.8|
+|Korean|ko-KR|0.10.1|
 |_Your Language_|?|?|
 
 ### How to contribute
