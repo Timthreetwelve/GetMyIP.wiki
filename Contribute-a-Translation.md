@@ -9,6 +9,7 @@
 |German|de-DE|0.9.6|
 |French|fr-FR|0.9.8|
 |Korean|ko-KR|0.10.1|
+|Japanese|ja-JP|0.12.2|
 |_Your Language_|?|?|
 
 ### How to contribute
