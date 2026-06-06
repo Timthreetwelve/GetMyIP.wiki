@@ -2,6 +2,8 @@
 
 Thanks for taking an interest in Get My IP!
 
+> [!Note]
+> Please understand that Get My IP cannot change the IP or Geolocation information returned from the provider. If you feel that the IP or Geolocation information is incorrect, contact the provider. You can find links to the provider's websites on the About page.
 
 Would you like to help make Get My IP useful to more people around the world? [Contribute a translation](https://github.com/Timthreetwelve/GetMyIP/wiki/Contribute-a-Translation). ✍️
 
